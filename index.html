@@ -1,0 +1,98 @@
+<!DOCTYPE html>
+<html>
+<head>
+
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<style>
+
+body{
+    margin:0;
+}
+
+/* Default Image */
+img{
+    height:700px;
+    width:1500px;
+    position:absolute;
+    z-index:-1;          
+}
+
+/* Default Text */
+p{
+    font-size: 30px;
+    text-align: center;
+    color: white;
+    padding-top: 300px;
+}    
+
+.btn{
+    margin-top: 20px;
+    padding: 10px 20px;
+    border: none;
+    border-radius: 25px;
+    background: #ff4e50;
+    color: white;
+    font-size: 16px;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+.btn:hover{
+    transform: scale(1.1);
+}  
+
+/* ✅ PERFECT MOBILE FIX */
+@media screen and (max-width: 600px){
+
+    img{
+        width:100%;
+        height:100vh;
+        object-fit:cover;
+        position:fixed;
+        top:0;
+        left:0;
+    }
+
+    .qq{
+        height:100vh;
+        display:flex;
+        flex-direction:column;
+        justify-content:center;
+        align-items:center;
+        text-align:center;
+        padding:20px;
+    }
+
+    p{
+        font-size:20px;
+        padding-top:0;
+    }
+
+    .btn{
+        font-size:14px;
+    }
+
+}
+
+</style>
+</head>
+
+<body>
+
+<img src="pic2.jpg">
+
+<div class="qq">
+<p>
+Happy Birthday to my <font color="red">favorite person..❤️</font><br>
+Happy 24..😍<br>
+Always be happy and wishing you a all success in your life..🫶🏻
+</p>
+
+<a href="quotes.html">
+<center><button class="btn">Click..</button></center>
+</a>
+</div>
+
+</body>
+</html>
